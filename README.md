@@ -12,14 +12,11 @@ the dashboard that explains it, and shipping the AI system that runs on it.
 
 ### Selected work
 
-**[RoomPulse](https://github.com/youssif-h2005/RoomPulse)** — camera-free activity recognition from WiFi channel state information: four postures from one ESP32-S3 link, with a decision layer that abstains instead of guessing.
+**[RoomPulse](https://github.com/youssif-h2005/RoomPulse)** — camera-free activity recognition from WiFi channel state information: four postures from one ESP32-S3 link, with a decision layer that abstains instead of guessing. Live app: [youssif-h2005.github.io/RoomPulse](https://youssif-h2005.github.io/RoomPulse/)
 `Python` `scikit-learn` `ESP32-S3` `WiFi CSI`
 
-**[SlideTutor](https://github.com/youssif-h2005/SlideTutor)** — a study tool that turns lecture slides into grounded answers, quizzes and exam practice. Five answer modes (slides, web, model, or any mix), a citation to the exact slide behind every claim, and generated summaries, formula sheets, practice questions and exam reports from the same index.
+**[SlideTutor](https://github.com/youssif-h2005/SlideTutor)** — final-year project. A study tool that turns lecture slides into grounded answers, quizzes and exam practice. Five answer modes (slides, web, model, or any mix), a citation to the exact slide behind every claim, and generated summaries, formula sheets, practice questions and exam reports from the same index. Live app: [slidetutor-yk.streamlit.app](https://slidetutor-yk.streamlit.app/)
 `Python` `Streamlit` `RAG` `ChromaDB`
-
-**[Banking Data Engineering Pipeline](https://github.com/youssif-h2005/Banking_System_Pipeline)** — an end-to-end pipeline for banking transactions: transaction generator, Apache Airflow orchestration, PySpark star-schema processing, Snowflake warehouse.
-`Airflow` `PySpark` `Snowflake` `ETL`
 
 ### Toolbox
 
