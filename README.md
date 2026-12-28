@@ -12,6 +12,9 @@ the dashboard that explains it, and shipping the AI system that runs on it.
 
 ### Selected work
 
+**[RoomPulse](https://github.com/youssif-h2005/RoomPulse)** — camera-free activity recognition from WiFi channel state information: four postures from one ESP32-S3 link, with a decision layer that abstains instead of guessing.
+`Python` `scikit-learn` `ESP32-S3` `WiFi CSI`
+
 **[SlideTutor](https://github.com/youssif-h2005/SlideTutor)** — a study tool that turns lecture slides into grounded answers, quizzes and exam practice. Five answer modes (slides, web, model, or any mix), a citation to the exact slide behind every claim, and generated summaries, formula sheets, practice questions and exam reports from the same index.
 `Python` `Streamlit` `RAG` `ChromaDB`
 
