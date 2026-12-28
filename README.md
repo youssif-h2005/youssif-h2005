@@ -12,7 +12,7 @@ the dashboard that explains it, and shipping the AI system that runs on it.
 
 ### Selected work
 
-**[HCIA-AI Study Assistant](https://github.com/youssif-h2005/HCIA-AI-Study-Assistant)** — a retrieval-augmented study assistant over lecture PDFs. Four answer modes, a citation to the exact slide behind every claim, and generated summaries, formula sheets, practice questions and exam reports from the same index.
+**[HCIA-AI Study Assistant](https://github.com/youssif-h2005/HCIA-AI-Study-Assistant)** — a retrieval-augmented study assistant over lecture PDFs. Five answer modes (slides, web, model, or any mix), a citation to the exact slide behind every claim, and generated summaries, formula sheets, practice questions and exam reports from the same index.
 `Python` `Streamlit` `RAG` `ChromaDB`
 
 **[Banking Data Engineering Pipeline](https://github.com/youssif-h2005/Banking_System_Pipeline)** — an end-to-end pipeline for banking transactions: transaction generator, Apache Airflow orchestration, PySpark star-schema processing, Snowflake warehouse.
